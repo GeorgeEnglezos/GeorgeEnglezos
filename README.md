@@ -21,6 +21,10 @@
 - 🎮 App and game development is my hobby: cross-platform apps with **Flutter** and mini games in **Unity**, some published on [itch.io](https://judge-g.itch.io/)
 - 📫 Reach me at **englezosgiorgos@gmail.com**
 
+<div align="center">
+ <a href="https://trendshift.io/repositories/33319?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-33319" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/33319/daily?language=Dart" alt="GeorgeEnglezos%2FScrcpy-GUI | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/33319?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-33319" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/33319/weekly?language=Dart" alt="GeorgeEnglezos%2FScrcpy-GUI | Trendshift" width="250" height="55"/></a>
+</div>
+
 ---
 
 ### 🏆 Personal Projects
