@@ -43,7 +43,13 @@
         <sub><em>Scrcpy-GUI</em></sub>
       </td>
       <td align="center" width="50%">
-        <img alt="RetroAchievements ROM Manager in action" src="docs/rarm-app-tour.gif" /><br />
+        <img alt="Repo Updater in action" src="docs/repo-updater-app-tour.gif" /><br />
+        <sub><em>Repo Updater</em></sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <img alt="RetroAchievements ROM Manager in action" src="docs/rarm-app-tour.gif" width="50%" /><br />
         <sub><em>RetroAchievements ROM Manager</em></sub>
       </td>
     </tr>
