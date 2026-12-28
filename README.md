@@ -30,7 +30,8 @@
 ### 🏆 Personal Projects
 
 - 🖥️ **[Scrcpy-GUI](https://github.com/GeorgeEnglezos/Scrcpy-GUI)** *(Flutter)* – Desktop app that makes `scrcpy` easy to use.  ⭐ 450+ GitHub stars · featured in Android emulation and dev communities
-- 🌐 **[scrcpy-ui.web.app](https://scrcpy-ui.web.app/)** *(Angular)* – Web version of the desktop app (work in progress). Import packages, codecs, and commands for the full experience. No login required; everything is saved locally in the browser.
+- 📦 **[Repo Updater](https://github.com/GeorgeEnglezos/Repo-Updater)** *(Flutter)*: Desktop and Android app that checks the open source projects you follow on GitHub, GitLab and Codeberg for new releases, then downloads and installs them.
+- 🌐 **[scrcpy-ui.web.app](https://scrcpy-ui.web.app/)** *(Angular)* – Web version of Scrcpy-GUI (work in progress). Import packages, codecs, and commands for the full experience. No login required; everything is saved locally in the browser.
 - 🎯 **[RetroAchievements ROM Manager](https://github.com/GeorgeEnglezos/retroachievements-rom-manager)** *(Flutter)* – Scans your local ROM library and tracks your RetroAchievements progress, achievement counts, and completion.
 - 🛸 **[Stellaroid](https://judge-g.itch.io/stellaroid)** *(Unity)* – A small arcade game demo published on itch.io.
 
