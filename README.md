@@ -38,13 +38,19 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%">
-        <img alt="Scrcpy-GUI in action" src="docs/scrcpy-app-tour.gif" /><br />
+      <td align="center" colspan="2">
+        <img alt="Scrcpy-GUI in action" src="docs/scrcpy-app-tour.gif" width="50%" /><br />
         <sub><em>Scrcpy-GUI</em></sub>
       </td>
+    </tr>
+    <tr>
       <td align="center" width="50%">
-        <img alt="Repo Updater in action" src="docs/repo-updater-app-tour.gif" /><br />
-        <sub><em>Repo Updater</em></sub>
+        <img alt="Repo Updater in the light theme" src="docs/repo-updater-app-tour.gif" /><br />
+        <sub><em>Repo Updater, light theme</em></sub>
+      </td>
+      <td align="center" width="50%">
+        <img alt="Repo Updater in the dark theme" src="docs/repo-updater-app-tour-dark.gif" /><br />
+        <sub><em>Repo Updater, dark theme</em></sub>
       </td>
     </tr>
     <tr>
